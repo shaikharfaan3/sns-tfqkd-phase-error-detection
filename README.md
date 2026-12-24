@@ -70,7 +70,7 @@ Or open the notebook in VS Code with the Jupyter extension and choose **Run All*
 
 ## Authors
 
-H. Singh, N. Javiya, A. Shaikh, H. Gholap (Department of Physics, Fergusson College (Autonomous), Pune).
+ A. Shaikh, H. Singh, N. Javiya,
 
 ## References
 
